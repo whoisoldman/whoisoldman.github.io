@@ -92,11 +92,12 @@ flowchart TB
 | Initiative | Scope |
 |:--|:--|
 | **Secure distributed services** | Distributed service architecture, private control planes, encrypted delivery, network routing, resilient operations and verified recovery. *Implementation details remain private.* |
+<!--
 | [**SoundBloqs Community**](https://soundbloqs.com/) | Community platform for art, sound, and creative collaboration |
 | [**TrustMoney.Club**](https://club.trustmoney.uk/) | Digital presence for a finance-focused community |
 | [**TrustMoney.UK**](https://trustmoney.uk/) | International business and consulting presence |
 | [**TrustMoney Telegram**](https://t.me/tmclubinfo_bot/) | Messaging and automated information delivery |
-
+-->
 <details>
 <summary><b>Open-source repositories & experiments</b> · expand</summary>
 
